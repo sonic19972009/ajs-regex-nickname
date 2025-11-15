@@ -1,0 +1,38 @@
+{
+  "name": "ajs-regex-nickname",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/sonic19972009/ajs-regex-nickname#readme",
+  "bugs": {
+    "url": "https://github.com/sonic19972009/ajs-regex-nickname/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonic19972009/ajs-regex-nickname.git"
+  },
+  "license": "ISC",
+  "author": "sonic19972009",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "webpack --mode=development",
+    "start": "webpack serve --open",
+    "lint": "eslint src/js/**/*.js",
+    "test": "mocha --recursive src/js/__test__"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "babel-loader": "^10.0.0",
+    "chai": "^6.2.1",
+    "eslint": "^9.39.1",
+    "mocha": "^11.7.5",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "dependencies": {
+    "core-js": "^3.46.0",
+    "regenerator-runtime": "^0.14.1"
+  }
+}
